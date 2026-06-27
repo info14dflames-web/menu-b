@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "menu",
+  "name": "menu-b",
   "main": "src/index.ts",
   "compatibility_date": "2025-10-08",
   "d1_databases": [
